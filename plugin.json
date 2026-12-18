@@ -1,0 +1,17 @@
+{
+  "name": "tst-race-condition-concurrency-bugs",
+  "displayName": "Diagnosing and Fixing Race Conditions, Deadlocks, and Async Ordering Bugs (Chẩn đoán và sửa lỗi Race Condition, Deadlock và bất đồng bộ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-race-condition-concurrency-bugs",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Diagnosing and Fixing Race Conditions, Deadlocks, and Async Ordering Bugs | Chẩn đoán và sửa lỗi Race Condition, Deadlock và bất đồng bộ - Phát hiện và xử lý triệt để race condition",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-race-condition-concurrency-bugs (Chẩn đoán và sửa lỗi Race Condition, Deadlock và bất đồng bộ) to my current task",
+    "Validate inputs and checklist for tst-race-condition-concurrency-bugs"
+  ]
+}
